@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.jlegendo.overlay'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.jlegendo.overlay'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
